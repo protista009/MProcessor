@@ -1,9 +1,5 @@
 `timescale 1ns/1ps
 
-// Company: IIT(ISM) Dhanbad
-// Engineer: Amit Patel
-// 
-// Create Date: 05.07.2025 10:18:32
 // Design Name: 5 stage pipelined architecture of mips32 
 // Module Name: mips_32
 // Project Name: MIPS 32-bit Processor
